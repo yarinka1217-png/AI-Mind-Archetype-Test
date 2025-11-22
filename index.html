@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Тест: Архетип мислення</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <div class="card">
+        <header class="card-header">
+          <div class="badge">AI • Mind Archetype Test</div>
+          <h1 class="card-title">Який у тебе архетип мислення?</h1>
+          <p class="card-subtitle">
+            Пройди короткий преміум-тест і дізнайся, як працює твій розум —
+            аналітик, творець, лідер чи інженер.
+          </p>
+        </header>
+
+        <!-- Стартовий екран -->
+        <section id="start-screen" class="screen active">
+          <div class="intro-block">
+            <p>
+              Тест складається з <strong>12 питань</strong>. Обирай варіант,
+              який найбільше схожий на тебе — відповіді можна проходити
+              інтуїтивно.
+            </p>
+            <ul class="intro-list">
+              <li>⏱ Час проходження: 3–5 хвилин</li>
+              <li>
+                🧠 4 архетипи мислення: Мислитель, Творець, Лідер, Інженер
+              </li>
+              <li>📌 Результат — зрозумілий профіль із сильними сторонами</li>
+            </ul>
+          </div>
+
+          <button id="start-btn" class="primary-btn">Почати тест</button>
+        </section>
+
+        <!-- Екран питання -->
+        <section id="question-screen" class="screen">
+          <div class="progress">
+            <span id="step-indicator">Питання 1 з 12</span>
+            <div class="progress-bar">
+              <div id="progress-bar-fill"></div>
+            </div>
+          </div>
+
+          <div class="question-block">
+            <h2 id="question-text"></h2>
+            <div id="options-container" class="options"></div>
+          </div>
+
+          <div class="footnote">
+            Відповідай чесно для точнішого результату. Інтуїтивна відповідь —
+            зазвичай правильна.
+          </div>
+        </section>
+
+        <!-- Екран результату -->
+        <section id="result-screen" class="screen">
+          <div class="result-badge" id="result-emoji">🧠</div>
+          <h2 id="result-title"></h2>
+          <p id="result-desc" class="result-desc"></p>
+
+          <div class="result-extra">
+            <h3>Що це означає для тебе:</h3>
+            <ul id="result-details" class="result-list"></ul>
+          </div>
+
+          <!-- Блок підтримки автора -->
+          <div class="support-box">
+            <p class="support-text">
+              Дякую за ваш внесок у мою роботу й розвиток у сфері ІТ 💛<br />
+              Ви диво!
+            </p>
+
+            <a
+              href="https://send.monobank.ua/jar/6u7ENzTYV2"
+              target="_blank"
+              class="support-button"
+            >
+              💛 Підтримати автора
+            </a>
+
+            <p class="support-note">
+              🎯 Ціль: 200 ₴ <br />
+              💳 Картка: 4874 1000 2020 1102
+            </p>
+          </div>
+
+          <button id="restart-btn" class="secondary-btn">Пройти ще раз</button>
+        </section>
+      </div>
+
+      <footer class="page-footer">
+        Створено з любовʼю до розумних людей та штучного інтелекту ·
+        <span class="brand">AI Creator</span>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
